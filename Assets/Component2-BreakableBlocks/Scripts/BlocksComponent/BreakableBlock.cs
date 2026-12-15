@@ -1,7 +1,6 @@
 using UnityEngine;
 using UnityEngine.Events;
 using System;
-
 public class BreakableBlock : MonoBehaviour
 {
     [SerializeField]
@@ -11,6 +10,7 @@ public class BreakableBlock : MonoBehaviour
 
     public void SetDay(bool day)
     {
+        Debug.Log($"set day to {day}");
         isDay = day;
     }
 
