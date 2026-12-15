@@ -13,11 +13,13 @@ public class Movement : MonoBehaviour
     private bool onGround;
     public void SetSpeed(float speed)
     {
+        Debug.Log($"set speed {speed}");
         this.speed = speed;
     }
 
     public void SetJump(float jumpPower)
     {
+        Debug.Log($"set jump {jumpPower}");
         this.jumpPower = jumpPower;
     }
 
